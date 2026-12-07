@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Alerting.Api/Alerting.Api.csproj" />
+    <Project Path="src/Alerting.Application/Alerting.Application.csproj" />
+    <Project Path="src/Alerting.Domain/Alerting.Domain.csproj" />
+    <Project Path="src/Alerting.Infrastructure/Alerting.Infrastructure.csproj" />
+  </Folder>
+</Solution>
